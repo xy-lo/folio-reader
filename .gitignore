@@ -1,0 +1,5 @@
+.DS_Store
+*.pdf
+*.folio.json
+*.zip
+node_modules/
